@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CARMS.Api/CARMS.Api.csproj" />
+  <Project Path="CARMS.Cli/CARMS.Cli.csproj" />
+  <Project Path="CARMS.Core/CARMS.Core.csproj" />
+  <Project Path="CARMS.Infrastructure/CARMS.Infrastructure.csproj" />
+  <Project Path="CARMS.Tests/CARMS.Tests.csproj" />
+</Solution>
