@@ -6,7 +6,7 @@ social welfare office — from incident logging to the official quarterly report
 submits upward.
 
 > Built for a real Philippine LGU; sanitized for public release (generic seed data).
-> **Frontend:** [carms-web](../carms-web) — Vite + React 19 SPA. All data shown is fictional.
+> **Frontend:** [carms-frontend](https://github.com/Gabeeru/carms-frontend) — Vite + React 19 SPA. All data shown is fictional.
 
 ## What it does
 
